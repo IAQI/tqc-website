@@ -44,6 +44,7 @@ enableMissingTranslationPlaceholders = true
     images = ["/images/social-share.jpg"]
     email = "2027@tqc-conference.org"
     keywords = "event, quantum computation, communication, cryptography, TQC"
+    math = true # MathJax for LaTeX in paper titles and abstracts (conference-theme v0.2.0)
     copyright = "We :heart: quantum"
     copyright_link = "https://github.com/IAQI/tqc-website"
     # cfpUrl = "/2024/call"
