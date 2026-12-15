@@ -100,7 +100,7 @@ enableMissingTranslationPlaceholders = true
 [server]
   [[server.redirects]]
       from = "/"
-      to = "/2026/"
+      to = "/2027/"
       status = 302
       force = true 
 
