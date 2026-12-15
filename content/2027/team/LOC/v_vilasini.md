@@ -8,6 +8,6 @@ job: LOC Member
 type: LOC
 year: 2027
 socials: 
-  - link: 'https://scholar.google.com/citations?user=F8Y2tmkAAAAJ&hl=en'
+  - link: 'https://vilasini-quantum.github.io'
     name: Site
 ---
