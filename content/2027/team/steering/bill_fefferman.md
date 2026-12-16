@@ -4,7 +4,7 @@ title: Bill Fefferman
 surname: Fefferman
 subtitle: University of Chicago
 photoURL: /2027/team/images/bill_fefferman.png
-job: SC Member
+job: SC Chair
 type: steering
 year: 2027
 socials:
