@@ -70,7 +70,7 @@ See the list of previous conferences <a style="color: yellow" href="/2027/histor
 
 | Date                                  | Event                                  |
 |:--------------------------------------|:---------------------------------------|
-| Early February 2026 | Talk submission deadline                       |
+| Early February 2027 | Talk submission deadline                       |
 | TBA  | Early poster notification deadline*            |
 | TBA  | Talk notification to authors                   |
 | TBA  | Poster-only submission deadline                |
@@ -87,6 +87,7 @@ authorizations. Submissions accepted at this stage will continue through the tal
 |:----|:----|
 |22 Nov 2026 | History page now links to the TQC archive of past editions|
 |18 Nov 2026 | Website 2027 created|
+|18 Dec 2026 | Added estimated talk submission deadline|
 {{% /home-keydate-table %}}
 
 {{% /home-keydates %}}
