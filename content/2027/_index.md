@@ -70,7 +70,7 @@ See the list of previous conferences <a style="color: yellow" href="/2027/histor
 
 | Date                                  | Event                                  |
 |:--------------------------------------|:---------------------------------------|
-| TBA  | Talk submission deadline                       |
+| Early February 2026 | Talk submission deadline                       |
 | TBA  | Early poster notification deadline*            |
 | TBA  | Talk notification to authors                   |
 | TBA  | Poster-only submission deadline                |
